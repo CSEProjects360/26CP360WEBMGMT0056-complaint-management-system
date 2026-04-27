@@ -1,0 +1,485 @@
+{
+  "admin": {
+    "email": "admin@example.com",
+    "password": "Admin@123",
+    "displayName": "System Admin",
+    "role": "admin"
+  },
+  "categories": [
+    "Complaint Properties",
+    "Complaint Tenants",
+    "Complaint Leases",
+    "Complaint Maintenance Tickets",
+    "Complaint Utility Bills"
+  ],
+  "departments": [
+    "Property Admin",
+    "Broker",
+    "Tenant Manager",
+    "Maintenance Staff"
+  ],
+  "records": [
+    {
+      "title": "Complaint Lease Renewal",
+      "description": "Property Code: CP-2026-0001 | Name: Aarav Sharma | Category: Complaint Operations | Owner Name: Aarav Sharma",
+      "status": "Active"
+    },
+    {
+      "title": "Complaint Maintenance Ticket",
+      "description": "Property Code: CP-2026-0002 | Name: Diya Patel | Category: Complaint Service | Owner Name: Diya Patel",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Complaint Visitor Entry",
+      "description": "Property Code: CP-2026-0003 | Name: Rohan Mehta | Category: Complaint Review | Owner Name: Rohan Mehta",
+      "status": "Approved"
+    },
+    {
+      "title": "Complaint Apartment Unit",
+      "description": "Property Code: CP-2026-0004 | Name: Ananya Rao | Category: Complaint Support | Owner Name: Ananya Rao",
+      "status": "In Progress"
+    },
+    {
+      "title": "Complaint Lease Renewal",
+      "description": "Property Code: CP-2026-0005 | Name: Kabir Singh | Category: Complaint Operations | Owner Name: Kabir Singh",
+      "status": "Closed"
+    },
+    {
+      "title": "Complaint Maintenance Ticket",
+      "description": "Property Code: CP-2026-0006 | Name: Isha Nair | Category: Complaint Service | Owner Name: Isha Nair",
+      "status": "Escalated"
+    },
+    {
+      "title": "Complaint Visitor Entry",
+      "description": "Property Code: CP-2026-0007 | Name: Arjun Verma | Category: Complaint Review | Owner Name: Arjun Verma",
+      "status": "Active"
+    },
+    {
+      "title": "Complaint Apartment Unit",
+      "description": "Property Code: CP-2026-0008 | Name: Meera Iyer | Category: Complaint Support | Owner Name: Meera Iyer",
+      "status": "Pending Review"
+    },
+    {
+      "title": "Complaint Lease Renewal",
+      "description": "Property Code: CP-2026-0009 | Name: Vivaan Joshi | Category: Complaint Operations | Owner Name: Vivaan Joshi",
+      "status": "Approved"
+    },
+    {
+      "title": "Complaint Maintenance Ticket",
+      "description": "Property Code: CP-2026-0010 | Name: Sara Khan | Category: Complaint Service | Owner Name: Sara Khan",
+      "status": "In Progress"
+    }
+  ],
+  "transactions": [
+    {
+      "type": "Assign Tenant",
+      "amount": 100,
+      "note": "Assign Tenant for complaint management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Renew Lease",
+      "amount": 200,
+      "note": "Renew Lease for complaint management with clear steps, ownership, and audit-ready status updates."
+    },
+    {
+      "type": "Resolve Complaint",
+      "amount": 300,
+      "note": "Resolve Complaint for complaint management with clear steps, ownership, and audit-ready status updates."
+    }
+  ],
+  "domainEntities": [
+    {
+      "name": "ComplaintProperty",
+      "plural": "Complaint Properties",
+      "route": "/complaint-properties",
+      "seed": [
+        {
+          "propertyCode": "CP-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Complaint Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "location": "Pune",
+          "propertyType": "Complaint Operations",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "propertyCode": "CP-2026-0002",
+          "name": "Diya Patel",
+          "category": "Complaint Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "location": "Mumbai",
+          "propertyType": "Complaint Service",
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "propertyCode": "CP-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Complaint Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "location": "Bengaluru",
+          "propertyType": "Complaint Review",
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "propertyCode": "CP-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Complaint Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "location": "Hyderabad",
+          "propertyType": "Complaint Support",
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "propertyCode": "CP-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Complaint Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "location": "Ahmedabad",
+          "propertyType": "Complaint Operations",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "propertyCode": "CP-2026-0006",
+          "name": "Isha Nair",
+          "category": "Complaint Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "location": "Jaipur",
+          "propertyType": "Complaint Service",
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "propertyCode": "CP-2026-0007",
+          "name": "Arjun Verma",
+          "category": "Complaint Review",
+          "ownerName": "Arjun Verma",
+          "status": "Active",
+          "location": "Chennai",
+          "propertyType": "Complaint Review",
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "propertyCode": "CP-2026-0008",
+          "name": "Meera Iyer",
+          "category": "Complaint Support",
+          "ownerName": "Meera Iyer",
+          "status": "Pending Review",
+          "location": "Kochi",
+          "propertyType": "Complaint Support",
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "propertyCode": "CP-2026-0009",
+          "name": "Vivaan Joshi",
+          "category": "Complaint Operations",
+          "ownerName": "Vivaan Joshi",
+          "status": "Approved",
+          "location": "Indore",
+          "propertyType": "Complaint Operations",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "propertyCode": "CP-2026-0010",
+          "name": "Sara Khan",
+          "category": "Complaint Service",
+          "ownerName": "Sara Khan",
+          "status": "In Progress",
+          "location": "Lucknow",
+          "propertyType": "Complaint Service",
+          "title": "Complaint Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "ComplaintTenant",
+      "plural": "Complaint Tenants",
+      "route": "/complaint-tenants",
+      "seed": [
+        {
+          "tenantCode": "CT-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Complaint Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "phone": "+91 9800000000",
+          "moveInDate": "2026-05-01",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "tenantCode": "CT-2026-0002",
+          "name": "Diya Patel",
+          "category": "Complaint Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "phone": "+91 9800013791",
+          "moveInDate": "2026-05-02",
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "tenantCode": "CT-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Complaint Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "phone": "+91 9800027582",
+          "moveInDate": "2026-05-03",
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "tenantCode": "CT-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Complaint Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "phone": "+91 9800041373",
+          "moveInDate": "2026-05-04",
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "tenantCode": "CT-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Complaint Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "phone": "+91 9800055164",
+          "moveInDate": "2026-05-05",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "tenantCode": "CT-2026-0006",
+          "name": "Isha Nair",
+          "category": "Complaint Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "phone": "+91 9800068955",
+          "moveInDate": "2026-05-06",
+          "title": "Complaint Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "ComplaintLease",
+      "plural": "Complaint Leases",
+      "route": "/complaint-leases",
+      "seed": [
+        {
+          "leaseCode": "CL-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Complaint Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "leaseNo": "CL-2026-0001",
+          "startDate": "2026-05-01",
+          "rentAmount": 1250,
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "leaseCode": "CL-2026-0002",
+          "name": "Diya Patel",
+          "category": "Complaint Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "leaseNo": "CL-2026-0002",
+          "startDate": "2026-05-02",
+          "rentAmount": 2500,
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "leaseCode": "CL-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Complaint Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "leaseNo": "CL-2026-0003",
+          "startDate": "2026-05-03",
+          "rentAmount": 3750,
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "leaseCode": "CL-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Complaint Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "leaseNo": "CL-2026-0004",
+          "startDate": "2026-05-04",
+          "rentAmount": 5000,
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "leaseCode": "CL-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Complaint Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "leaseNo": "CL-2026-0005",
+          "startDate": "2026-05-05",
+          "rentAmount": 6250,
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "leaseCode": "CL-2026-0006",
+          "name": "Isha Nair",
+          "category": "Complaint Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "leaseNo": "CL-2026-0006",
+          "startDate": "2026-05-06",
+          "rentAmount": 7500,
+          "title": "Complaint Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "ComplaintMaintenanceTicket",
+      "plural": "Complaint Maintenance Tickets",
+      "route": "/complaint-maintenance-tickets",
+      "seed": [
+        {
+          "maintenanceTicketCode": "CMT-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Complaint Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "ticketNo": "CMT-2026-0001",
+          "issueType": "Complaint Operations",
+          "priority": "High",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "maintenanceTicketCode": "CMT-2026-0002",
+          "name": "Diya Patel",
+          "category": "Complaint Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "ticketNo": "CMT-2026-0002",
+          "issueType": "Complaint Service",
+          "priority": "Medium",
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "maintenanceTicketCode": "CMT-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Complaint Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "ticketNo": "CMT-2026-0003",
+          "issueType": "Complaint Review",
+          "priority": "Low",
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "maintenanceTicketCode": "CMT-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Complaint Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "ticketNo": "CMT-2026-0004",
+          "issueType": "Complaint Support",
+          "priority": "Critical",
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "maintenanceTicketCode": "CMT-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Complaint Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "ticketNo": "CMT-2026-0005",
+          "issueType": "Complaint Operations",
+          "priority": "High",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "maintenanceTicketCode": "CMT-2026-0006",
+          "name": "Isha Nair",
+          "category": "Complaint Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "ticketNo": "CMT-2026-0006",
+          "issueType": "Complaint Service",
+          "priority": "Medium",
+          "title": "Complaint Maintenance Ticket"
+        }
+      ]
+    },
+    {
+      "name": "ComplaintUtilityBill",
+      "plural": "Complaint Utility Bills",
+      "route": "/complaint-utility-bills",
+      "seed": [
+        {
+          "utilityBillCode": "CUB-2026-0001",
+          "name": "Aarav Sharma",
+          "category": "Complaint Operations",
+          "ownerName": "Aarav Sharma",
+          "status": "Active",
+          "billNo": "CUB-2026-0001",
+          "amount": 1250,
+          "paymentStatus": "Active",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "utilityBillCode": "CUB-2026-0002",
+          "name": "Diya Patel",
+          "category": "Complaint Service",
+          "ownerName": "Diya Patel",
+          "status": "Pending Review",
+          "billNo": "CUB-2026-0002",
+          "amount": 2500,
+          "paymentStatus": "Pending Review",
+          "title": "Complaint Maintenance Ticket"
+        },
+        {
+          "utilityBillCode": "CUB-2026-0003",
+          "name": "Rohan Mehta",
+          "category": "Complaint Review",
+          "ownerName": "Rohan Mehta",
+          "status": "Approved",
+          "billNo": "CUB-2026-0003",
+          "amount": 3750,
+          "paymentStatus": "Approved",
+          "title": "Complaint Visitor Entry"
+        },
+        {
+          "utilityBillCode": "CUB-2026-0004",
+          "name": "Ananya Rao",
+          "category": "Complaint Support",
+          "ownerName": "Ananya Rao",
+          "status": "In Progress",
+          "billNo": "CUB-2026-0004",
+          "amount": 5000,
+          "paymentStatus": "In Progress",
+          "title": "Complaint Apartment Unit"
+        },
+        {
+          "utilityBillCode": "CUB-2026-0005",
+          "name": "Kabir Singh",
+          "category": "Complaint Operations",
+          "ownerName": "Kabir Singh",
+          "status": "Closed",
+          "billNo": "CUB-2026-0005",
+          "amount": 6250,
+          "paymentStatus": "Closed",
+          "title": "Complaint Lease Renewal"
+        },
+        {
+          "utilityBillCode": "CUB-2026-0006",
+          "name": "Isha Nair",
+          "category": "Complaint Service",
+          "ownerName": "Isha Nair",
+          "status": "Escalated",
+          "billNo": "CUB-2026-0006",
+          "amount": 7500,
+          "paymentStatus": "Escalated",
+          "title": "Complaint Maintenance Ticket"
+        }
+      ]
+    }
+  ]
+}
